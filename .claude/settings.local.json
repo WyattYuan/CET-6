@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell *)",
+      "PowerShell(Get-ChildItem \"D:\\\\Users\\\\admin\\\\Documents\\\\100Areas\\\\CET-6\" | ForEach-Object { Write-Output \"$\\($_.Name\\) [$\\($_.Extension\\)] $\\($_.Length\\)\" })",
+      "PowerShell(Get-ChildItem \"D:\\\\Users\\\\admin\\\\Documents\\\\100Areas\\\\CET-6\\\\真题pdf\" | ForEach-Object { Write-Output \"$\\($_.Name\\) $\\($_.Length\\)\" })",
+      "Bash(python -c \"import pdfplumber; print\\('ok'\\)\")",
+      "Bash(python -c \"import PyPDF2; print\\('ok'\\)\")",
+      "Bash(python -c \"import fitz; print\\('ok'\\)\")",
+      "Bash(python *)",
+      "Bash(uv *)",
+      "Bash(tesseract --version)"
+    ]
+  }
+}
